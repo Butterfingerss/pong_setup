@@ -48,6 +48,7 @@ fi
 declare -A REPOS=(
     ["device/nothing/Pong"]="https://github.com/Butterfingerss/device_nothing_Pong.git|17-6.12"
     ["vendor/nothing/Pong"]="https://github.com/Butterfingerss/Vendor_nothing_Pong.git|17-6.12"
+    ["vendor/nothing/camera"]="https://github.com/Butterfingerss/vendor_nothing_camera.git|calcite-phone2"
     ["vendor/qcom/opensource/interfaces"]="https://github.com/Butterfingerss/android_vendor_qcom_opensource_interfaces.git|lineage-24.0"
     ["kernel/nothing/sm8475"]="https://github.com/Thunderstorm1708/kernel_nothing_pong.git|17-6.12"
     ["kernel/nothing/sm8475-modules"]="https://github.com/Thunderstorm1708/kernel_nothing_sm8475-modules.git|17-6.12"
